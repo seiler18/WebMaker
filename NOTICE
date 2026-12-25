@@ -1,0 +1,21 @@
+WebMaker
+Copyright (C) 2026 Jesús Seiler (https://github.com/seiler18)
+
+Este programa es software libre bajo la GNU Affero General Public License,
+versión 3 o posterior (archivo LICENSE), o bajo una licencia comercial del
+autor (LICENCIA-COMERCIAL.md), a elección de quien lo use.
+
+Término adicional según la sección 7(b) de la AGPL-3.0: toda copia o versión
+modificada debe conservar este aviso y el crédito «WebMaker — creado por
+Jesús Seiler» en su documentación y, si la tiene, en la pantalla «Acerca de».
+
+Los sitios que Jesús Seiler hace con esta plantilla se entregan con la licencia
+que él acuerde con cada cliente, no con la AGPL. Por eso los archivos de
+`plantilla/` no llevan cabecera de licencia: se copian al sitio nuevo. Quien use
+la plantilla por su cuenta sí queda sujeto a esta licencia.
+
+Componentes de terceros, con su propia licencia:
+- Skill Impeccable (`.claude/skills/impeccable`, `.claude/agents/impeccable-*`),
+  de Paul Bakaus: Apache-2.0. https://github.com/pbakaus/impeccable
+- Skill playwright-cli (`.claude/skills/playwright-cli`), de Microsoft: Apache-2.0.
+- Vite: MIT. Es la única dependencia de los sitios que salen de la plantilla.
