@@ -14,7 +14,7 @@ después se aparta.
 
 ## De dónde sale
 
-De [seiler18.github.io/Curriculo](https://seiler18.github.io/Curriculo/) y de
+De [jesusseiler.com/Curriculo](https://jesusseiler.com/Curriculo/) y de
 sus catorce hitos de correcciones.
 
 Aquel sitio llegó a un punto bueno, pero todo lo aprendido estaba atrapado
@@ -208,7 +208,7 @@ GitHub Actions → GitHub Pages · Node ≥ 20.19
 
 ---
 
-Jesús Seiler — [seiler18.github.io/Curriculo](https://seiler18.github.io/Curriculo/)
+Jesús Seiler — [jesusseiler.com/Curriculo](https://jesusseiler.com/Curriculo/)
 
 ## Licencia
 

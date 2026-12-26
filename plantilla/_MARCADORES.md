@@ -49,7 +49,7 @@ mano.
 | `{{LEMA}}` | Frase de marca, sin comillas (las pone el CSS) | `Ingeniería que sostiene` |
 | `{{DESCRIPCION}}` | Meta description. 150-160 caracteres | — |
 | `{{TITULO_SEO}}` | Lo que va tras el nombre en el `<title>` | `Consultoría en gestión` |
-| `{{URL_PRODUCCION}}` | Con barra final | `https://seiler18.github.io/ceder/` |
+| `{{URL_PRODUCCION}}` | Con barra final | `https://jesusseiler.com/ceder/` |
 | `{{REPO}}` | Nombre del repositorio, para el `base` de Vite | `ceder` |
 | `{{SLUG}}` | `name` del package.json: minúsculas y guiones | `ceder-web` |
 | `{{CORREO}}` | Buzón del formulario de contacto | — |
